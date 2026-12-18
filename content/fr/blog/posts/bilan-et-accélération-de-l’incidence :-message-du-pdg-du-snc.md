@@ -2,7 +2,7 @@
 layout: blog
 title: 'Bilan et accélération de l’incidence : message du PDG du SNC'
 description: >-
-   Paul Wagner (PDG) présente le rapport annuel 2024-2025 et le plan tactique 2025-2026 pour améliorer la prestation des services numériques au sein du GC.
+  Paul Wagner (PDG) présente le rapport annuel 2024-2025 et le plan tactique 2025-2026 pour améliorer la prestation des services numériques au sein du GC.
 author: ' Paul N. Wagner, président-directeur général, Service numérique canadien '
 date: '2025-08-15T09:12:00'
 image: https://articles.alpha.canada.ca/uploads/sites/25/2025/08/AR_Post_2025_Blog_Post_FR_copy_3-scaled.jpg
