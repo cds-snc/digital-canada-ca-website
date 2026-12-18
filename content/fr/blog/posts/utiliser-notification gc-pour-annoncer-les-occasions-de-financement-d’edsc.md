@@ -2,7 +2,7 @@
 layout: blog
 title: 'Utiliser Notification GC pour annoncer les occasions de financement d’EDSC'
 description: >-
-   Découvrez comment l’initiative de modernisation d’EDSC utilise Notification GC pour accroître la visibilité du public sur les occasions de subventions et de contributions
+  Découvrez comment l’initiative de modernisation d’EDSC utilise Notification GC pour accroître la visibilité du public sur les occasions de subventions et de contributions
 author: 'Alejandra Frankovich, conseillère en programmes à EDSC'
 date: '2024-03-14T09:03:51'
 image: https://articles.alpha.canada.ca/uploads/sites/25/2024/03/PBS_UsingGCNotifyUpdatesESDCGrantsContributions_Blog_FR.jpg
