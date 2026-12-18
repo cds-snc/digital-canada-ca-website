@@ -6,7 +6,7 @@ description: >-
 author: ' Kat Hutton (chercheuse en design, Notification GC)'
 date: '2026-07-23T14:03:37'
 image: https://articles.alpha.canada.ca/uploads/sites/25/2026/07/Blog-on-GC-Notify-API-research_Blog_Post_FR.jpg
-image-alt: 
+image-alt:
 thumb: https://articles.alpha.canada.ca/uploads/sites/25/2026/07/Blog-on-GC-Notify-API-research_Blog_Post_FR.jpg
 tags: ["Notification GC","Recherche"]
 translationKey: blog-api-research-notify
