@@ -20,7 +20,7 @@ translationKey: blog-year-end-2026
 
 
 
-<p>In April, <a href="https://digital.canada.ca/2026/09/28/simplifying-access-to-government-programs-and-services-with-canadalogin/" rel="noopener" target="_blank">CanadaLogin (formerly known as Sign In Canada) went live</a> after extensive preparations.</p>
+<p>In April, <a href="https://digital.canada.ca/2026/09/28/simplifying-access-to-government-programs-and-services-with-canadalogin/" rel="noopener" target="_blank">CanadaLogin (formerly known as GC Sign in) went live</a> after extensive preparations.</p>
 
 
 
@@ -68,7 +68,7 @@ translationKey: blog-year-end-2026
 
 
 
-<p>In June, on behalf of the Government of Canada, <a href="https://digital.canada.ca/2026/06/29/the-government-of-canada-through-the-canadian-digital-service-joins-the-digital-public-goods-alliance/" rel="noopener" target="_blank">CDS proudly joined the Digital Public Goods Alliance</a> (DPGA), a multi-stakeholder initiative that helps organizations across the globe use and share digital public goods (DPGs).</p>
+<p>In June, on behalf of the Government of Canada, <a href="https://digital.canada.ca/2026/06/29/the-government-of-canada-through-the-canadian-digital-service-joins-the-digital-public-goods-alliance/" rel="noopener" target="_blank">CDS proudly joined the Digital Public Goods Alliance (DPGA)</a>, a multi-stakeholder initiative that helps organizations across the globe use and share digital public goods (DPGs).</p>
 
 
 
@@ -134,7 +134,7 @@ translationKey: blog-year-end-2026
 
 
 
-<p>We also signed memoranda of understanding (MOUs) with the <a href="https://www.canada.ca/en/innovation-science-economic-development/news/2025/12/canada-and-the-united-kingdom-strengthen-ties-on-quantum-and-digital-infrastructure.html">United Kingdom</a> and the <a href="https://www.canada.ca/en/innovation-science-economic-development/news/2025/12/canada-and-the-european-union-to-deepen-their-collaboration-on-artificial-intelligence-and-digital-credentials-and-trust-services.html">European Union</a> (EU) to share best practices and advance digital credentials.</p>
+<p>We also signed memoranda of understanding (MOUs) with the <a href="https://www.canada.ca/en/innovation-science-economic-development/news/2025/12/canada-and-the-united-kingdom-strengthen-ties-on-quantum-and-digital-infrastructure.html">United Kingdom</a> and the <a href="https://www.canada.ca/en/innovation-science-economic-development/news/2025/12/canada-and-the-european-union-to-deepen-their-collaboration-on-artificial-intelligence-and-digital-credentials-and-trust-services.html" rel="noopener" target="_blank">European Union (EU)</a> to share best practices and advance digital credentials.</p>
 
 
 
