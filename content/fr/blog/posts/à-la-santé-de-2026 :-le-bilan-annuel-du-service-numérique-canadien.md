@@ -20,7 +20,7 @@ translationKey: blog-year-end-2026
 
 
 
-<p>En avril, <a href="https://numerique.canada.ca/2026/09/28/connexioncanada-un-acc%C3%A8s-simplifi%C3%A9-aux-programmes-et-services-du-gouvernement/" rel="noopener" target="_blank">ConnexionCanada (anciennement connu sous le nom d’Authenti-Canada) a été mis en ligne</a> à la suite d’importantes préparations.</p>
+<p>En avril, <a href="https://numerique.canada.ca/2026/09/28/connexioncanada-un-acc%C3%A8s-simplifi%C3%A9-aux-programmes-et-services-du-gouvernement/" rel="noopener" target="_blank">ConnexionCanada (anciennement connu sous le nom Connexion GC) a été mis en ligne</a> à la suite d’importantes préparations.</p>
 
 
 
@@ -48,19 +48,19 @@ translationKey: blog-year-end-2026
 
 
 
-<p><a href="https://numerique.canada.ca/2026/09/29/b%C3%A2tir-pour-changer-les-choses--trois-produits-un-seul-mod%C3%A8le-op%C3%A9rationnel/" rel="noopener" target="_blank">Les produits de la Plateforme du SNC</a> (Formulaires GC, Notification GC et Système de design GC) ont été utiles à des millions de personnes au Canada.</p>
+<p><a href="https://numerique.canada.ca/2026/09/29/b%C3%A2tir-pour-changer-les-choses--trois-produits-un-seul-mod%C3%A8le-op%C3%A9rationnel/" rel="noopener" target="_blank">Les produits de la Plateforme du SNC</a> (Formulaires&nbsp;GC, Notification&nbsp;GC et Système de design&nbsp;GC) ont été utiles à des millions de personnes au Canada.</p>
 
 
 
-<p>Rien que cette année, <a href="https://articles.alpha.canada.ca/forms-formulaires/fr/" rel="noopener" target="_blank">Formulaires GC</a> a permis de recevoir plus d’un million de soumissions, soit plus que le total de toutes les années précédentes.</p>
+<p>Rien que cette année, <a href="https://articles.alpha.canada.ca/forms-formulaires/fr/" rel="noopener" target="_blank">Formulaires&nbsp;GC</a> a permis de recevoir plus d’un million de soumissions, soit plus que le total de toutes les années précédentes.</p>
 
 
 
-<p><a href="https://notification.canada.ca/accueil" rel="noopener" target="_blank">Notification GC</a> a permis l’envoi de plus de 100 millions de messages, et compte plus de 1 000 services actifs parmi ses utilisateurs dans l’ensemble du gouvernement.</p>
+<p><a href="https://notification.canada.ca/accueil" rel="noopener" target="_blank">Notification&nbsp;GC</a> a permis l’envoi de plus de 100&nbsp;millions de messages, et compte plus de 1&nbsp;000&nbsp;services actifs parmi ses utilisateurs dans l’ensemble du gouvernement.</p>
 
 
 
-<p><a href="https://systeme-design.canada.ca/fr/" rel="noopener" target="_blank">Système de design GC</a> a atteint un état stable et est entré en production. L’outil peut maintenant aider encore plus de ministères du GC à créer plus rapidement des services modernes et accessibles.</p>
+<p><a href="https://systeme-design.canada.ca/fr/" rel="noopener" target="_blank">Système de design&nbsp;GC</a> a atteint un état stable et est entré en production. L’outil peut maintenant aider encore plus de ministères du GC à créer plus rapidement des services modernes et accessibles.</p>
 
 
 
@@ -125,7 +125,7 @@ translationKey: blog-year-end-2026
 
 
 
-<li>Soutien pour la refonte du Portail de données numériques du Service hydrographique du Canada par Pêches et Océans Canada, qui publie près de 300 000 cartes et tableaux chaque année pour soutenir la navigation sécuritaire sur les voies navigables du Canada.</li>
+<li>Soutien pour la refonte du Portail de données numériques du Service hydrographique du Canada par Pêches et Océans Canada, qui publie près de 300&nbsp;000&nbsp;cartes et tableaux chaque année pour soutenir la navigation sécuritaire sur les voies navigables du Canada.</li>
 </ul>
 
 
@@ -134,7 +134,7 @@ translationKey: blog-year-end-2026
 
 
 
-<p>Nous avons également signé des protocoles d’entente (PE) avec le <a href="https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2025/12/le-canada-et-le-royaume-uni-renforcent-leurs-liens-dans-le-domaine-de-linfrastructure-quantique-et-numerique.html" rel="noopener" target="_blank">Royaume-Uni</a> et l’<a href="https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2025/12/le-canada-et-lunion-europeenne-approfondissent-leur-collaboration-en-matiere-dintelligence-artificielle-de-justificatifs-numeriques-et-de-services-.html" rel="noopener" target="_blank">Union européenne</a> (UE) afin de mettre en commun nos meilleures pratiques et de faire progresser les justificatifs numériques.</p>
+<p>Nous avons également signé des protocoles d’entente (PE) avec le <a href="https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2025/12/le-canada-et-le-royaume-uni-renforcent-leurs-liens-dans-le-domaine-de-linfrastructure-quantique-et-numerique.html" rel="noopener" target="_blank">Royaume-Uni</a> et l’<a href="https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2025/12/le-canada-et-lunion-europeenne-approfondissent-leur-collaboration-en-matiere-dintelligence-artificielle-de-justificatifs-numeriques-et-de-services-.html" rel="noopener" target="_blank">Union européenne (UE)</a> afin de mettre en commun nos meilleures pratiques et de faire progresser les justificatifs numériques.</p>
 
 
 
@@ -146,7 +146,7 @@ translationKey: blog-year-end-2026
 
 
 
-<p>Enfin, ce qui est peut-être notre plus grande nouvelle de l’année : en septembre, <a href="https://www.pm.gc.ca/fr/nouvelles/communiques/2026/09/03/premier-ministre-carney-lance-transformation-numerique-canada" rel="noopener" target="_blank">le premier ministre a annoncé</a> la création de <a href="https://www.canada.ca/fr/services-partages/a-propos-tnc.html" rel="noopener" target="_blank">Transformation numérique Canada</a>, un nouvel organisme qui regroupera le SNC, Services partagés Canada et certaines fonctions du Secrétariat du Conseil du Trésor du Canada, de Services publics et Approvisionnement Canada et d’Emploi et Développement social Canada. Grâce à cette expertise numérique et à cette capacité de prestation de services issues de l’ensemble du gouvernement, l’organisme améliorera la façon dont le gouvernement développe, acquiert et utilise la technologie. </p>
+<p>Enfin, ce qui est peut-être notre plus grande nouvelle de l’année&nbsp;: en septembre, <a href="https://www.pm.gc.ca/fr/nouvelles/communiques/2026/09/03/premier-ministre-carney-lance-transformation-numerique-canada" rel="noopener" target="_blank">le premier ministre a annoncé</a> la création de <a href="https://www.canada.ca/fr/services-partages/a-propos-tnc.html" rel="noopener" target="_blank">Transformation numérique Canada</a>, un nouvel organisme qui regroupera le SNC, Services partagés Canada et certaines fonctions du Secrétariat du Conseil du Trésor du Canada, de Services publics et Approvisionnement Canada et d’Emploi et Développement social Canada. Grâce à cette expertise numérique et à cette capacité de prestation de services issues de l’ensemble du gouvernement, l’organisme améliorera la façon dont le gouvernement développe, acquiert et utilise la technologie. </p>
 
 
 
